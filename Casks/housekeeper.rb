@@ -1,6 +1,6 @@
 cask "housekeeper" do
-  version "1.5.0"
-  sha256 "eb71609cc820b3084710e84d2a30557dcfb0e71b808ebdb965b64c2574b83bbe"
+  version "1.6.0"
+  sha256 "334c12e44f3e2a96f2eed4445b0543a004addb449435d6188f6043194cce1002"
 
   url "https://github.com/knorthfield/housekeeper/releases/download/v#{version}/Housekeeper.zip"
   name "Housekeeper"
