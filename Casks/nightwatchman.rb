@@ -1,6 +1,6 @@
 cask "nightwatchman" do
-  version "1.3"
-  sha256 "e6b5c0d8444f3a222ff5578462e9a337b9b7b0b4d17aa6076703160a085bf0cb"
+  version "1.4"
+  sha256 "b1ae4eb30fbe65f03778f3b50b64b174ec3cfff55d53caadacfbca83d93acc50"
 
   url "https://github.com/knorthfield/nightwatchman/releases/download/v#{version}/Nightwatchman.zip"
   name "Night Watchman"
