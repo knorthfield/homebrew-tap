@@ -1,6 +1,6 @@
 cask "archivist" do
-  version "1.3"
-  sha256 "d7acdc342786d17fb528ef9269d7a8b451aa3ad812e504fe0613af0b46a4f939"
+  version "1.4"
+  sha256 "8a30dd50c8498ad24e84dad4aef68f7421d9ee28e633342ce50e0f656c2939d9"
 
   url "https://github.com/knorthfield/archivist/releases/download/v#{version}/Archivist.zip"
   name "Archivist"
