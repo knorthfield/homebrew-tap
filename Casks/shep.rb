@@ -1,6 +1,6 @@
 cask "shep" do
-  version "0.23"
-  sha256 "219c86796eae22928c16e9cc78ec4b3b4b3d5627ef5dc57c2d6b140be1dcee80"
+  version "0.24"
+  sha256 "ac71d2b8278051b252dfb42f00c260816260d12bce0ddf7ea175deb0c3c462f8"
 
   url "https://github.com/knorthfield/shep/releases/download/v#{version}/Shep.zip"
   name "Shep"
