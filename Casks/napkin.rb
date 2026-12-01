@@ -1,6 +1,6 @@
 cask "napkin" do
-  version "1.2"
-  sha256 "4db28d3d2df88b1c5aff38dc2db78416a0dcc45e4ee003ec34d80303ac6edb6a"
+  version "1.3"
+  sha256 "0bfeb5f166a5e550244035c730ba5cc329b930cb3d7bb573db289aa5b78741ff"
 
   url "https://github.com/knorthfield/napkin/releases/download/v#{version}/Napkin.zip"
   name "Napkin"
