@@ -1,6 +1,6 @@
 cask "quartermaster" do
-  version "0.4"
-  sha256 "35a7eac7b12d5487a2b80f09c4ceab739e1ee6640dad518680a60ee35316e156"
+  version "0.5"
+  sha256 "62512ee3c5fbbf5a709c2d0bab81164136f503e9a7c87f0116bf313cc2eec67c"
 
   url "https://github.com/knorthfield/quartermaster/releases/download/v#{version}/Quartermaster.zip"
   name "Quartermaster"
