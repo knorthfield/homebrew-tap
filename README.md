@@ -10,6 +10,7 @@ brew install --cask knorthfield/tap/napkin
 brew install --cask knorthfield/tap/shep
 brew install --cask knorthfield/tap/housekeeper
 brew install --cask knorthfield/tap/archivist
+brew install --cask knorthfield/tap/quartermaster
 ```
 
 | Cask | App |
@@ -21,3 +22,4 @@ brew install --cask knorthfield/tap/archivist
 | `shep` | [Shep](https://github.com/knorthfield/shep): the terminals and coding agents of herdr-core. Spaces, tabs, panes and agent status. |
 | `housekeeper` | [Housekeeper](https://github.com/knorthfield/housekeeper): file automation. Watches folders and runs your rules on the files that arrive. |
 | `archivist` | [Archivist](https://github.com/knorthfield/archivist): clipboard history. A bar at the bottom of the screen with search and pinboards. |
+| `quartermaster` | [Quartermaster](https://github.com/knorthfield/quartermaster): a library-style file manager. Your files by kind, plain-English search and folder rules. |
