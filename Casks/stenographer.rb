@@ -1,6 +1,6 @@
 cask "stenographer" do
-  version "1.7"
-  sha256 "c0a00331b451a42f6936b42c0e3d2b05359c75af83676c09f6a3ebedefb75170"
+  version "1.8"
+  sha256 "7d750e1a9067093d020d6e1f6ecb5e866268c3b0652534c9d21810473c4a827d"
 
   url "https://github.com/knorthfield/stenographer/releases/download/v#{version}/Stenographer.zip"
   name "Stenographer"
