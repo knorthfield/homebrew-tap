@@ -1,6 +1,6 @@
 cask "clerk" do
-  version "1.6"
-  sha256 "059a7178167f17b39c21398cb9e3efadef9244394926f8be206466cd565661be"
+  version "1.7"
+  sha256 "f43a59879e29cc75a2a7cf6326f88f8e6bd3a426ec7666e8b011b7f91c1f5a46"
 
   url "https://github.com/knorthfield/clerk/releases/download/v#{version}/Clerk.zip"
   name "Clerk"
