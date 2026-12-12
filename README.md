@@ -11,6 +11,7 @@ brew install --cask knorthfield/tap/shep
 brew install --cask knorthfield/tap/housekeeper
 brew install --cask knorthfield/tap/archivist
 brew install --cask knorthfield/tap/quartermaster
+brew install --cask knorthfield/tap/noop
 ```
 
 | Cask | App |
@@ -23,3 +24,4 @@ brew install --cask knorthfield/tap/quartermaster
 | `housekeeper` | [Housekeeper](https://github.com/knorthfield/housekeeper): file automation. Watches folders and runs your rules on the files that arrive. |
 | `archivist` | [Archivist](https://github.com/knorthfield/archivist): clipboard history. A bar at the bottom of the screen with search and pinboards. |
 | `quartermaster` | [Quartermaster](https://github.com/knorthfield/quartermaster): a file browser. Folders as columns, your files by kind, plain-English search and folder rules. |
+| `noop` | [NOOP](https://github.com/knorthfield/noop): an offline companion app for WHOOP straps. All data stays on your Mac. |
