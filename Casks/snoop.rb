@@ -1,6 +1,6 @@
 cask "snoop" do
-  version "0.1.0"
-  sha256 "576fd9c7795e7508295d5ed58bec56d4eb52f7c590a715644a1cbe50fd383cc7"
+  version "0.1.1"
+  sha256 "d03746fd3396a3cad0082bef639bb0d970be21b44709d59e73c43f2d6c059d7a"
 
   url "https://github.com/knorthfield/snoop/releases/download/v#{version}/Snoop-#{version}.zip"
   name "Snoop"
